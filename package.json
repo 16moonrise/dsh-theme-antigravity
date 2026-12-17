@@ -1,0 +1,50 @@
+{
+  "name": "dsh-theme-antigravity",
+  "version": "1.0.0",
+  "description": "Antigravity Dark skin for DeepSeek Harness Desktop — pixel-sampled indigo-slate palette, double-ring glass composer bezel, sleek 24px user pill bubbles, and calm reading contrast.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "antigravity",
+    "dark-theme",
+    "ui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/16moonrise/dsh-theme-antigravity.git"
+  },
+  "homepage": "https://github.com/16moonrise/dsh-theme-antigravity#readme",
+  "bugs": {
+    "url": "https://github.com/16moonrise/dsh-theme-antigravity/issues"
+  },
+  "license": "MIT"
+}
